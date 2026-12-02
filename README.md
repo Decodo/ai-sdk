@@ -38,8 +38,8 @@ console.log(text);
 
 | Tool | What the model gets |
 |---|---|
-| `scrape` | One page as Markdown, cut at 45,000 characters with `truncated` and `totalLength` |
-| `search` | Ranked search results |
+| `scrape` | One page as Markdown, with `truncated`. Content over 45,000 characters is cut, and `totalLength` then says how long the page was |
+| `search` | Ranked organic results, plus the answer box, top stories, people-also-ask and related searches when the engine returns them |
 | `map` | A site's URLs, 10 by default and at most 500 |
 | `crawl_start` | A `crawl_id` right away; crawls 10 pages by default and at most 100 |
 | `crawl_status` | Status and page counts; finished once `status` is no longer `pending` |
