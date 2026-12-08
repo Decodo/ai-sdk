@@ -18,9 +18,9 @@ describe.skipIf(!apiKey)('live', { timeout: 180_000 }, () => {
   });
 
   it('searches', async () => {
-    const output = await run<{ organic?: unknown[] }>(tools.search, { query: 'decodo' });
+    const output = await run<{ organic?: unknown[]; search_results?: unknown[] }>(tools.search, { query: 'decodo' });
 
-    expect(output.organic?.length).toBeGreaterThan(0);
+    expect((output.search_results ?? output.organic)?.length).toBeGreaterThan(0);
   });
 
   it('maps a site', async () => {
