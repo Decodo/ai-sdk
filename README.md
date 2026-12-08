@@ -147,4 +147,4 @@ space or other character that cannot be sent in a header.
 
 ## License
 
-Released under the [MIT License](https://github.com/Decodo/Decodo/blob/master/LICENSE).
+Released under the [MIT License](LICENSE).
